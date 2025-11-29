@@ -1,0 +1,13 @@
+ #myCanvas {
+    border: 1px solid black;
+    margin-top: 0px;
+    margin-left: 100px;
+    background-color: skyblue;
+}
+
+#myCanvas1 {
+    border: 1px solid black;
+    margin-left: 100px;
+    background-color: black;
+    margin-top: 20px;
+} 
